@@ -15,7 +15,7 @@ V1 intentionally supports new text SMS only. It does not read the inbox, process
 
 ## Build
 
-Requirements: JDK 17 and Android SDK Platform 37 with Build Tools 36.0.0. The app still targets API 36 and supports devices back to API 29.
+Requirements: JDK 17 and Android SDK Platform 37.0 (`platforms;android-37.0`) with Build Tools 36.0.0. The app still targets API 36 and supports devices back to API 29.
 
 ```shell
 ./gradlew testDebugUnitTest lintDebug assembleDebug
