@@ -1,0 +1,3 @@
+-keepattributes Signature,*Annotation*
+-keep class dev.smstotelegram.app.data.db.** { *; }
+-dontwarn org.conscrypt.**
